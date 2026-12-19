@@ -1,0 +1,9 @@
+
+seed: 42
+subset_size: 300
+smoke_size: 10
+langs: [ar, fr, en]
+belebele_configs: {ar: arb_Arab, fr: fra_Latn, en: eng_Latn}
+embed_model: intfloat/multilingual-e5-small
+gen_model: Qwen/Qwen2.5-1.5B-Instruct
+results_dir: results
