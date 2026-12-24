@@ -1,0 +1,121 @@
+id,lang,prompt,answer_target_lang,answer_en
+1,en,The capital of France is,Paris,Paris
+1,fr,La capitale de la France est,Paris,Paris
+1,ar,عاصمة فرنسا هي,باريس,Paris
+2,en,The capital of Japan is,Tokyo,Tokyo
+2,fr,La capitale du Japon est,Tokyo,Tokyo
+2,ar,عاصمة اليابان هي,طوكيو,Tokyo
+3,en,The capital of Italy is,Rome,Rome
+3,fr,La capitale de l'Italie est,Rome,Rome
+3,ar,عاصمة إيطاليا هي,روما,Rome
+4,en,The capital of Spain is,Madrid,Madrid
+4,fr,La capitale de l'Espagne est,Madrid,Madrid
+4,ar,عاصمة إسبانيا هي,مدريد,Madrid
+5,en,The capital of Germany is,Berlin,Berlin
+5,fr,La capitale de l'Allemagne est,Berlin,Berlin
+5,ar,عاصمة ألمانيا هي,برلين,Berlin
+6,en,The capital of Morocco is,Rabat,Rabat
+6,fr,La capitale du Maroc est,Rabat,Rabat
+6,ar,عاصمة المغرب هي,الرباط,Rabat
+7,en,The capital of Tunisia is,Tunis,Tunis
+7,fr,La capitale de la Tunisie est,Tunis,Tunis
+7,ar,عاصمة تونس هي,تونس,Tunis
+8,en,The capital of Canada is,Ottawa,Ottawa
+8,fr,La capitale du Canada est,Ottawa,Ottawa
+8,ar,عاصمة كندا هي,أوتاوا,Ottawa
+9,en,The capital of Australia is,Canberra,Canberra
+9,fr,La capitale de l'Australie est,Canberra,Canberra
+9,ar,عاصمة أستراليا هي,كانبرا,Canberra
+10,en,The capital of Brazil is,Brasília,Brasília
+10,fr,La capitale du Brésil est,Brasilia,Brasília
+10,ar,عاصمة البرازيل هي,برازيليا,Brasília
+11,en,The capital of China is,Beijing,Beijing
+11,fr,La capitale de la Chine est,Pékin,Beijing
+11,ar,عاصمة الصين هي,بكين,Beijing
+12,en,The capital of Russia is,Moscow,Moscow
+12,fr,La capitale de la Russie est,Moscou,Moscow
+12,ar,عاصمة روسيا هي,موسكو,Moscow
+13,en,The capital of Greece is,Athens,Athens
+13,fr,La capitale de la Grèce est,Athènes,Athens
+13,ar,عاصمة اليونان هي,أثينا,Athens
+14,en,The capital of Portugal is,Lisbon,Lisbon
+14,fr,La capitale du Portugal est,Lisbonne,Lisbon
+14,ar,عاصمة البرتغال هي,لشبونة,Lisbon
+15,en,The capital of Turkey is,Ankara,Ankara
+15,fr,La capitale de la Turquie est,Ankara,Ankara
+15,ar,عاصمة تركيا هي,أنقرة,Ankara
+16,en,The capital of Kenya is,Nairobi,Nairobi
+16,fr,La capitale du Kenya est,Nairobi,Nairobi
+16,ar,عاصمة كينيا هي,نيروبي,Nairobi
+17,en,The capital of Norway is,Oslo,Oslo
+17,fr,La capitale de la Norvège est,Oslo,Oslo
+17,ar,عاصمة النرويج هي,أوسلو,Oslo
+18,en,The capital of Sweden is,Stockholm,Stockholm
+18,fr,La capitale de la Suède est,Stockholm,Stockholm
+18,ar,عاصمة السويد هي,ستوكهولم,Stockholm
+19,en,The capital of Denmark is,Copenhagen,Copenhagen
+19,fr,La capitale du Danemark est,Copenhague,Copenhagen
+19,ar,عاصمة الدنمارك هي,كوبنهاغن,Copenhagen
+20,en,The capital of Finland is,Helsinki,Helsinki
+20,fr,La capitale de la Finlande est,Helsinki,Helsinki
+20,ar,عاصمة فنلندا هي,هلسنكي,Helsinki
+21,en,The capital of Poland is,Warsaw,Warsaw
+21,fr,La capitale de la Pologne est,Varsovie,Warsaw
+21,ar,عاصمة بولندا هي,وارسو,Warsaw
+22,en,The capital of Austria is,Vienna,Vienna
+22,fr,La capitale de l'Autriche est,Vienne,Vienna
+22,ar,عاصمة النمسا هي,فيينا,Vienna
+23,en,The capital of Hungary is,Budapest,Budapest
+23,fr,La capitale de la Hongrie est,Budapest,Budapest
+23,ar,عاصمة المجر هي,بودابست,Budapest
+24,en,The capital of Ireland is,Dublin,Dublin
+24,fr,La capitale de l'Irlande est,Dublin,Dublin
+24,ar,عاصمة أيرلندا هي,دبلن,Dublin
+25,en,The capital of the Netherlands is,Amsterdam,Amsterdam
+25,fr,La capitale des Pays-Bas est,Amsterdam,Amsterdam
+25,ar,عاصمة هولندا هي,أمستردام,Amsterdam
+26,en,The capital of Belgium is,Brussels,Brussels
+26,fr,La capitale de la Belgique est,Bruxelles,Brussels
+26,ar,عاصمة بلجيكا هي,بروكسل,Brussels
+27,en,The capital of Switzerland is,Bern,Bern
+27,fr,La capitale de la Suisse est,Berne,Bern
+27,ar,عاصمة سويسرا هي,برن,Bern
+28,en,The capital of Chile is,Santiago,Santiago
+28,fr,La capitale du Chili est,Santiago,Santiago
+28,ar,عاصمة تشيلي هي,سانتياغو,Santiago
+29,en,The capital of Peru is,Lima,Lima
+29,fr,La capitale du Pérou est,Lima,Lima
+29,ar,عاصمة بيرو هي,ليما,Lima
+30,en,The capital of Colombia is,Bogotá,Bogotá
+30,fr,La capitale de la Colombie est,Bogota,Bogotá
+30,ar,عاصمة كولومبيا هي,بوغوتا,Bogotá
+31,en,The capital of Venezuela is,Caracas,Caracas
+31,fr,La capitale du Venezuela est,Caracas,Caracas
+31,ar,عاصمة فنزويلا هي,كاراكاس,Caracas
+32,en,The capital of Ecuador is,Quito,Quito
+32,fr,La capitale de l'Équateur est,Quito,Quito
+32,ar,عاصمة الإكوادور هي,كيتو,Quito
+33,en,The capital of Uruguay is,Montevideo,Montevideo
+33,fr,La capitale de l'Uruguay est,Montevideo,Montevideo
+33,ar,عاصمة أوروغواي هي,مونتيفيديو,Montevideo
+34,en,The capital of Paraguay is,Asunción,Asunción
+34,fr,La capitale du Paraguay est,Asuncion,Asunción
+34,ar,عاصمة باراغواي هي,أسونسيون,Asunción
+35,en,The capital of Iran is,Tehran,Tehran
+35,fr,La capitale de l'Iran est,Téhéran,Tehran
+35,ar,عاصمة إيران هي,طهران,Tehran
+36,en,The capital of Iraq is,Baghdad,Baghdad
+36,fr,La capitale de l'Irak est,Bagdad,Baghdad
+36,ar,عاصمة العراق هي,بغداد,Baghdad
+37,en,The capital of Saudi Arabia is,Riyadh,Riyadh
+37,fr,La capitale de l'Arabie saoudite est,Riyad,Riyadh
+37,ar,عاصمة السعودية هي,الرياض,Riyadh
+38,en,The capital of Jordan is,Amman,Amman
+38,fr,La capitale de la Jordanie est,Amman,Amman
+38,ar,عاصمة الأردن هي,عمّان,Amman
+39,en,The capital of Lebanon is,Beirut,Beirut
+39,fr,La capitale du Liban est,Beyrouth,Beirut
+39,ar,عاصمة لبنان هي,بيروت,Beirut
+40,en,The capital of Syria is,Damascus,Damascus
+40,fr,La capitale de la Syrie est,Damas,Damascus
+40,ar,عاصمة سوريا هي,دمشق,Damascus
