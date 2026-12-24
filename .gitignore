@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+data/emb_*.npy
+
+*.pyc
+.ipynb_checkpoints/
+data/*.npy

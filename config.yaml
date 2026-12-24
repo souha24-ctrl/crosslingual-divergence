@@ -1,9 +1,23 @@
-
 seed: 42
 subset_size: 300
 smoke_size: 10
 langs: [ar, fr, en]
 belebele_configs: {ar: arb_Arab, fr: fra_Latn, en: eng_Latn}
-embed_model: intfloat/multilingual-e5-small
+embedder: e5-small
+embedders:
+  e5-small:
+    name: intfloat/multilingual-e5-small
+    query_prefix: "query: "
+    passage_prefix: "passage: "
+    max_seq_length: 512
+    half: false
+  bge-m3:
+    name: BAAI/bge-m3
+    query_prefix: ""
+    passage_prefix: ""
+    max_seq_length: 512
+    half: true
+top_k: 5
+bootstrap_resamples: 1000
 gen_model: Qwen/Qwen2.5-1.5B-Instruct
 results_dir: results
